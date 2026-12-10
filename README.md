@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="BLAZEBRO. I build games, systems and digital economies.">
-</p>
-
 ## 01 / JOLLY POP
 
 A digital slot game built around probability, mathematical precision and classic arcade aesthetics.
